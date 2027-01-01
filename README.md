@@ -2,10 +2,14 @@
 
 An IPTV player for Android phones and LG webOS TVs. It plays your own playlists. It contains no channels and suggests none. Free, for personal use.
 
-**[Download the newest version](https://github.com/HazemMancy/dida-releases/releases/latest)**
+## DiDa 2.1.0
 
-- Phone: open the `.apk` file on Android 7 or newer, and allow the install when Android asks.
-- TV: the `.ipk` file is installed through LG's Developer Mode.
+- **[Download for Android phones](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.1.0.apk)** (.apk, Android 7 or newer). Allow the install when Android asks.
+- **[Download for LG TVs](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/tv/com.hazem.lyvra_2.1.0_all.ipk)** (.ipk). It is installed through LG's Developer Mode.
+
+Your phone is the remote and keyboard of your TV: type the phone's number on the TV once. Google Drive sync shares playlists, favorites, history and the place where you stopped. Tested on a computer, not yet on a real LG TV.
+
+هاتفك الآن جهاز تحكم ولوحة مفاتيح للتلفاز: اكتب الرقم الذي يظهر على الهاتف في التلفاز مرة واحدة.
 
 Both apps then look here for updates. You can switch that off in Settings.
 
