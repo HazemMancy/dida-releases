@@ -1,14 +1,14 @@
 {
   "notes": {
-    "en": "Your phone is now the remote and keyboard of your TV. Google sign-in works. Setting up the TV goes straight over your Wi-Fi.",
-    "ar": "هاتفك الآن جهاز تحكم ولوحة مفاتيح للتلفاز. تسجيل الدخول إلى Google يعمل. إعداد التلفاز يتم مباشرة عبر شبكة Wi-Fi لديك."
+    "en": "TV: the arrows now reach the top bar and every button, so the pointer is no longer needed.",
+    "ar": "التلفاز: الأسهم تصل الآن إلى القائمة العلوية وكل الأزرار دون الحاجة إلى المؤشر."
   },
   "tv": {
-    "version": "2.1.0",
+    "version": "2.1.1",
     "shell": 1,
-    "js": "tv/app-2.1.0.js",
-    "jsSum": "psAV8f7UFi8Cn5HcI+dvIK1GeQVc4b5GXf5D92Wpj47RZMcO8d5ajzWCGl2rwJ6iYyAmAgyBClSMw6LZNVcxng==",
-    "sig": "P4B2yGeLAJ1OJU5tik0G34ncGYmzYpciU1x6P3KPORkFUsmM1aT0Et1w7nDVLu74/bqKl16qBLT4R1h3lu81Aw=="
+    "js": "tv/app-2.1.1.js",
+    "jsSum": "zTKy1AZuu2K2HI6X/ixTt7IpPX043ARokyn1n91wROZ8IaraFNKdvNv+SSO2drdOU8RZ2KAjyXYdjzQg06UB4g==",
+    "sig": "7P9IoJup6ou8lCvpv/HZDn22aL9NQrUphvbLXcKAFg+0EQIvl5LB3g9RS9awzlhHpaltkE3skTBJxVEuclkfAw=="
   },
   "phone": {
     "version": "2.1.0",
