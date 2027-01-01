@@ -1,0 +1,12 @@
+DiDa uses these free components:
+
+libVLC for Android (VideoLAN), GNU Lesser General Public License 2.1
+  https://code.videolan.org/videolan/libvlcjni
+  The library is included unchanged. Its source code is at the address above.
+mpegts.js, Apache License 2.0
+React, MIT License
+norigin-spatial-navigation, MIT License
+TweetNaCl.js, public domain
+fflate, MIT License
+idb-keyval, Apache License 2.0
+Readex Pro font, SIL Open Font License 1.1
