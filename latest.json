@@ -1,20 +1,20 @@
 {
   "notes": {
-    "en": "TV: the arrows now reach the top bar and every button, so the pointer is no longer needed.",
-    "ar": "التلفاز: الأسهم تصل الآن إلى القائمة العلوية وكل الأزرار دون الحاجة إلى المؤشر."
+    "en": "Football scores on Home: choose your leagues, tournaments and teams.",
+    "ar": "نتائج المباريات في الرئيسية: اختر الدوريات والبطولات والفرق."
   },
   "tv": {
-    "version": "2.1.1",
+    "version": "2.2.0",
     "shell": 1,
-    "js": "tv/app-2.1.1.js",
-    "jsSum": "zTKy1AZuu2K2HI6X/ixTt7IpPX043ARokyn1n91wROZ8IaraFNKdvNv+SSO2drdOU8RZ2KAjyXYdjzQg06UB4g==",
-    "sig": "7P9IoJup6ou8lCvpv/HZDn22aL9NQrUphvbLXcKAFg+0EQIvl5LB3g9RS9awzlhHpaltkE3skTBJxVEuclkfAw=="
+    "js": "tv/app-2.2.0.js",
+    "jsSum": "hghJNUuObkH9uDDJ8VqDCrYYLnLMh+2Djnq7c8QrjdpwuiR0vCgRP4P2jKdhRY8GBVT7RtAa0u3JYjpHz/+J/w==",
+    "sig": "GZJ9n8hZc8kcDNU4XE14VfCPkPuk30WK32UrlqpqmqvsCvyharQok8mM4uvY3X9wczKXFjj9a6X7kCsCdufcCg=="
   },
   "phone": {
-    "version": "2.1.0",
-    "code": 7,
-    "apk": "https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.1.0.apk",
-    "sha256": "0e671e8e5ab39bb03dd8616e9e5c5813d11ab3fcfc6e174524b0b81d596aac17",
-    "size": 23058764
+    "version": "2.2.0",
+    "code": 8,
+    "apk": "https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.2.0.apk",
+    "sha256": "6a99888fa5576cad00fc25a28ffe206c3cd80d8e0a00910a99ecc03f7a663cb5",
+    "size": 23066952
   }
 }
