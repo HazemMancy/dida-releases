@@ -1,0 +1,29 @@
+
+  configuration:
+    --arch=x86_64
+    --target-os=mingw32
+    --cross-prefix=x86_64-w64-mingw32-
+    --pkg-config=pkg-config --pkg-config-flags=--static
+    --enable-libopenh264
+    --enable-static
+    --disable-shared
+    --disable-doc
+    --disable-ffplay
+    --disable-ffprobe
+    --disable-avdevice
+    --disable-debug
+    --disable-devices
+    --disable-autodetect
+    --enable-zlib
+    --enable-schannel
+    --enable-w32threads
+    --disable-encoders
+    --enable-encoder='aac,libopenh264,webvtt,pcm_s16le'
+    --disable-decoder=libopenh264
+    --disable-muxers
+    --enable-muxer='mp4,webvtt,null,mpegts'
+    --disable-hwaccels
+    --disable-filters
+    --enable-filter='yadif,bwdif,scale,aresample,format,aformat,overlay,null,anull,setpts,asetpts,fps,idet,pan,volume,scale2ref,copy,acopy,trim,atrim,hflip,vflip,transpose'
+    --extra-cflags='-I/home/user/dida/desktop/engine/src/inst/include -O2'
+    --extra-ldflags='-L/home/user/dida/desktop/engine/src/inst/lib -static -s'

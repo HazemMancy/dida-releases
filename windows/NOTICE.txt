@@ -1,0 +1,37 @@
+DiDa for Windows carries these works of others:
+
+- FFmpeg 6.1.1, as a separate program, ffmpeg.exe, which DiDa.exe carries, writes to its own folder and starts.
+  Licence: GNU Lesser General Public License, version 2.1 or later. https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+  Built without changes and without any GPL part from the Ubuntu source package ffmpeg 6.1.1-3ubuntu5.
+  DiDa does not own FFmpeg; it belongs to its authors, https://ffmpeg.org. To use your own build of it, put it at
+  %LOCALAPPDATA%\DiDa\engine\own\ffmpeg.exe.
+- OpenH264 2.4.1 by Cisco Systems, inside that ffmpeg.exe (BSD 2-clause licence, text below). Built from source.
+- WebView2Loader by Microsoft (BSD-style licence, WebView2 SDK).
+- Rust libraries: wry, tao, ureq, tiny_http, chacha20poly1305, ed25519-dalek, sha2, serde_json, base64, getrandom,
+  windows-sys and what they need (MIT, Apache-2.0 or BSD licences; the list is desktop/Cargo.lock).
+- hls.js (Apache-2.0), mpegts.js (Apache-2.0), React (MIT), and the font Readex Pro (Open Font License).
+
+---- OpenH264 ----
+Copyright (c) 2013, Cisco Systems
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+
+* Redistributions of source code must retain the above copyright notice, this
+  list of conditions and the following disclaimer.
+
+* Redistributions in binary form must reproduce the above copyright notice, this
+  list of conditions and the following disclaimer in the documentation and/or
+  other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
