@@ -1,0 +1,20 @@
+{
+  "notes": {
+    "en": "Your phone is now the remote and keyboard of your TV. Google sign-in works. Setting up the TV goes straight over your Wi-Fi.",
+    "ar": "هاتفك الآن جهاز تحكم ولوحة مفاتيح للتلفاز. تسجيل الدخول إلى Google يعمل. إعداد التلفاز يتم مباشرة عبر شبكة Wi-Fi لديك."
+  },
+  "tv": {
+    "version": "2.1.0",
+    "shell": 1,
+    "js": "tv/app-2.1.0.js",
+    "jsSum": "psAV8f7UFi8Cn5HcI+dvIK1GeQVc4b5GXf5D92Wpj47RZMcO8d5ajzWCGl2rwJ6iYyAmAgyBClSMw6LZNVcxng==",
+    "sig": "P4B2yGeLAJ1OJU5tik0G34ncGYmzYpciU1x6P3KPORkFUsmM1aT0Et1w7nDVLu74/bqKl16qBLT4R1h3lu81Aw=="
+  },
+  "phone": {
+    "version": "2.1.0",
+    "code": 7,
+    "apk": "https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.1.0.apk",
+    "sha256": "0e671e8e5ab39bb03dd8616e9e5c5813d11ab3fcfc6e174524b0b81d596aac17",
+    "size": 23058764
+  }
+}
