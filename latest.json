@@ -1,7 +1,7 @@
 {
   "notes": {
-    "en": "Football scores on Home: choose your leagues, tournaments and teams.",
-    "ar": "نتائج المباريات في الرئيسية: اختر الدوريات والبطولات والفرق."
+    "en": "Phone and TV: football scores on Home, with the leagues, tournaments and teams you choose. Windows: the first public version.",
+    "ar": "الهاتف والتلفاز: نتائج المباريات في الرئيسية، مع اختيار الدوريات والبطولات والفرق. ويندوز: أول نسخة عامة."
   },
   "tv": {
     "version": "2.2.0",
@@ -16,5 +16,12 @@
     "apk": "https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.2.0.apk",
     "sha256": "6a99888fa5576cad00fc25a28ffe206c3cd80d8e0a00910a99ecc03f7a663cb5",
     "size": 23066952
+  },
+  "windows": {
+    "version": "2.2.0",
+    "exe": "https://raw.githubusercontent.com/HazemMancy/dida-releases/main/windows/DiDa-2.2.0.exe",
+    "sum": "NYpL/gLbtX5Nmo4X1dW0gm2XImneeWDG/Z6zI5XZzOQAqXPklPD0nUdctv4OHQrvolX2iY1yJ5tj6gGTxIbOBw==",
+    "size": 20554240,
+    "sig": "SIgXQweyOnxFEBnJbxtbOWFIhO4WPpppKLxa3kaYeWwLx4kcQhGpW9y8DOyp+LdsF52tsR+moOyYThFJf0AkBg=="
   }
 }
