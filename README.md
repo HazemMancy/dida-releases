@@ -4,16 +4,24 @@ An IPTV player for Android phones, LG webOS TVs and Windows. It plays your own p
 
 ## Downloads
 
-- **[Download for Android phones](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.2.0.apk)** (.apk, version 2.2.0, Android 7 or newer). Allow the install when Android asks.
-- **[Download for LG TVs](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/tv/com.hazem.lyvra_2.2.0_all.ipk)** (.ipk, version 2.2.0). It is installed through LG's Developer Mode.
-- **[Download for Windows](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/windows/DiDa-2.2.0.exe)** (.exe, version 2.2.0, 64-bit). One file: nothing to install and no administrator. Windows does not know the file yet, so it may warn: press More info, then Run anyway. Tested on an imitation of Windows, not yet on a real Windows PC.
+- **[Download for Android phones](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.3.0.apk)** (.apk, version 2.3.0, Android 7 or newer). Allow the install when Android asks.
+- **[Download for LG TVs](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/tv/com.hazem.lyvra_2.3.0_all.ipk)** (.ipk, version 2.3.0). It is installed through LG's Developer Mode.
+- **[Download for Windows](https://raw.githubusercontent.com/HazemMancy/dida-releases/main/windows/DiDa-2.3.0.exe)** (.exe, version 2.3.0, 64-bit). One file: nothing to install and no administrator. Windows does not know the file yet, so it may warn: press More info, then Run anyway. Tested on an imitation of Windows, not yet on a real Windows PC.
 - **[DiDa in the browser](https://hazemmancy.github.io/lyvra-pair/app/)**. Playlists whose address starts with http can't play there.
 
 Your phone is the remote and keyboard of your TV: type the phone's number on the TV once. Google Drive sync shares playlists, favorites, history and the place where you stopped.
 
-New in 2.2.0 for phone and TV: football scores on Home. Choose the big leagues and tournaments, or only your teams. Scores by [SportScore](https://sportscore.com/).
+New in 2.3.0:
 
-الجديد في 2.2.0 للهاتف والتلفاز: نتائج المباريات في الرئيسية. اختر الدوريات والبطولات الكبرى، أو فرقك فقط.
+- Phone: the small player glides to its corner. DiDa can play on with the phone locked or another app open, with buttons on the lock screen. Multiview shows up to four live channels.
+- TV: Multiview keeps up to four channels ready, and one press switches between them.
+- Windows: a smooth small player, and Multiview with up to four channels.
+
+How many channels can play at once depends on your own provider.
+
+الجديد في 2.3.0: مشغل صغير بحركة سلسة، والتشغيل يستمر والهاتف مقفل، ومشاهدة متعددة حتى أربع قنوات. عدد القنوات التي تعمل معًا يعتمد على مزود الخدمة.
+
+Football scores on Home: scores by [SportScore](https://sportscore.com/).
 
 هاتفك الآن جهاز تحكم ولوحة مفاتيح للتلفاز: اكتب الرقم الذي يظهر على الهاتف في التلفاز مرة واحدة.
 
