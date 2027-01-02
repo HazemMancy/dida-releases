@@ -1,21 +1,21 @@
 {
   "notes": {
-    "en": "Phone: the small player glides, DiDa plays on with the phone locked, and Multiview shows up to four live channels. TV: Multiview with up to four channels ready, one press to switch. Windows: smooth small player and Multiview.",
-    "ar": "الهاتف: مشغل صغير بحركة سلسة، والتشغيل يستمر والهاتف مقفل، ومشاهدة متعددة حتى أربع قنوات مباشرة. التلفاز: مشاهدة متعددة حتى أربع قنوات جاهزة والتبديل بضغطة واحدة. ويندوز: مشغل صغير بحركة سلسة ومشاهدة متعددة."
+    "en": "Phone: finds your LG TV by name; approve once on the TV, no number to type. The remote shows buttons for what is playing, and a second page controls the whole TV. Share DiDa with someone who uses their own Google account. TV: works with the new remote.",
+    "ar": "الهاتف: يجد تلفاز LG بالاسم، ووافق مرة واحدة على التلفاز بدون كتابة أرقام. الريموت يعرض أزرارًا لما يعمل الآن، وصفحة ثانية تتحكم في التلفاز كله. شارك DiDa مع من يستخدم حسابه الخاص على Google. التلفاز: يعمل مع الريموت الجديد."
   },
   "tv": {
-    "version": "2.3.0",
+    "version": "2.4.0",
     "shell": 1,
-    "js": "tv/app-2.3.0.js",
-    "jsSum": "HblBmbQlsGuJqiFI5a9fH+1CMXXrwYRu0U0jgmDCmPkoX4cMzjC99Npe0jLAqQ+pQZLfixwpVVGNMc+8x7NYsg==",
-    "sig": "LJU1ibeWOv5ia3OdtolWbeeI3PMo4DQ8FF7cWyeiNRsMUb1fMk3RR35UeKvyNwCDBGefrQadevEzq0fyF7w7DQ=="
+    "js": "tv/app-2.4.0.js",
+    "jsSum": "7zqX37hM7D+5A4dZXL+d14VMpV4vsdtcGzK+I7aWrywxdroMEK7L3baFzoUPMD5p7F1GDB4y2EXTseOd/7m2Mw==",
+    "sig": "4MsJujqtwsIrLPsrV30VlhxLb4HYttGsKBB6AYAp0r541Cr7+XqFrUOxEjDt1o/mTO5oHnJvAQmskfG7eumzCA=="
   },
   "phone": {
-    "version": "2.3.0",
-    "code": 9,
-    "apk": "https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.3.0.apk",
-    "sha256": "8894265798ac353f1e9ba42efee47cbf7b1d3286b0093f47fa20b1653ca891e9",
-    "size": 23079241
+    "version": "2.4.0",
+    "code": 10,
+    "apk": "https://raw.githubusercontent.com/HazemMancy/dida-releases/main/phone/DiDa-Android-2.4.0.apk",
+    "sha256": "75c997b34c3e3518c3b5d91423c7e68f494b3de5f21a92f4b0e8834f2860e5f8",
+    "size": 23107913
   },
   "windows": {
     "version": "2.3.0",
